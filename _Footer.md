@@ -1,1 +1,1 @@
-[Home](home) | [About](about-mothy-game) | [Terms of Use](documentation-terms-of-use)
+[Home](home) | [About](about-mothy-game) | [Terms of Use](terms-and-conditions)
