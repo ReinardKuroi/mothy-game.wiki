@@ -6,6 +6,6 @@ This is a starting point of this project, an alternative to a **game design docu
 
 | About Mothy Game | World | Creatures | Code Architecture | Community Links |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="https://i.imgur.com/EGaN8ou.png" alt="About icon" height="64" width="64"> | <img src="https://i.imgur.com/UBh4Uk8.png" alt="World icon" height="64" width="64"> | <img src="https://i.imgur.com/Y7zvkqK.png" alt="Creatures icon" height="64" width="64"> |  |  |
+| <img src="https://i.imgur.com/EGaN8ou.png" alt="About icon" height="64" width="64"> | <img src="https://i.imgur.com/UBh4Uk8.png" alt="World icon" height="64" width="64"> | <img src="https://i.imgur.com/Y7zvkqK.png" alt="Creatures icon" height="64" width="64"> | <img src="https://i.imgur.com/6DzRGZy.png" alt="Code icon" height="64" width="64"> |  |
 | [About Mothy Game](about-mothy-game) | [World](world) | [Creatures](creatures) | [Code Architecture](code-architecture) | [Community Links](community-links) |
 | A short description of the project | Universe of the game and playable locations | `Actual monsters and not quite men | Technical mumbo-jumbo | Soon<sup>tm</sup> |
