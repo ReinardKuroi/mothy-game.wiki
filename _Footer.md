@@ -1,1 +1,1 @@
-[Documentation terms of use](Documentation-terms-of-use)
+[Terms of Use](Documentation-terms-of-use)
