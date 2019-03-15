@@ -1,6 +1,6 @@
 This is a list of creatures that populate the universe of Mothy Game (I have to come up with a bloody name, don't I?). It is constantly updated and should include cross-references to code and other technical things, as well as the world section of the wiki.
 
-### Playable creatures and NPCs
+## Playable creatures and NPCs
 
 + [**Mothy**](mothy) is the main protagonist of the series. She is a young, bubbly hawkmoth who likes exploration and adventure. She is somewhat obsessed with bright lights.
 + [**Ant Queen**](ant-queen) is the queen of ants. Probably need more ant-related NPCs. She is very condescending but has some info to share.
@@ -9,7 +9,7 @@ This is a list of creatures that populate the universe of Mothy Game (I have to 
 + [**Olden Grub**](olden-grub) is the best guy in the caves. He da best. Add everything positive that can happen in the caves to him. He's basically Gerson.
 + add more
 
-### Hostile creatures
+## Hostile creatures
 
 + [**Zombie Ants**](zombie-ants)
 + [**Mosquitoes**](mosquitoes)
@@ -24,7 +24,7 @@ This is a list of creatures that populate the universe of Mothy Game (I have to 
 + [**Geckos**](geckos)
 + add more
 
-#### Bosses
+### Bosses
 
 + [**Anglerfish**](anglerfish-boss)
 + [**Hornet**](hornet-boss)
@@ -32,7 +32,7 @@ This is a list of creatures that populate the universe of Mothy Game (I have to 
 + [**Tarantula**](tarantula-boss)
 + [**Mole**](mole-boss)
 
-### Neutral creatures
+## Neutral creatures
 
 + [**Bees**](bees)
 + [**Glowworms**](glowworms)
