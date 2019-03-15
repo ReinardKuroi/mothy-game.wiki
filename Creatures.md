@@ -9,6 +9,7 @@ This is a list of creatures that populate the universe of **Mothy Game** (_I hav
 + [**Ant Prince**](ant-prince) is a male drone. He is a part of the sidequest regarding a new ant colony.
 + [**Young Princess**](ant-princess) is the future queen of the colony. Queen wants her to leave, or die.
 + [**Olden Grub**](olden-grub) is the best guy in the caves. He da best. Add everything positive that can happen in the caves to him. He's basically Gerson.
++ [**A Shiny Light**](shiny-light) appears in the caves. It calls for you.
 + add more
 
 ## Hostile creatures
