@@ -11,4 +11,4 @@ This is a starting point of this project, an alternative to a *game design docum
 
 and the textile doesnt work?
 
-[this is a link]()
+[this is a link](About-Mothy-Game)
