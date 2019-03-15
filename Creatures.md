@@ -30,8 +30,8 @@ This is a list of creatures that populate the universe of **Mothy Game** (_I hav
 
 + [**Anglerfish**](anglerfish-boss) lives in the deepest cave lake that is connected to the ocean. The waters near him are deserted. He doesn't talk to food, so don't bother.
 + [**Hornet**](hornet-boss) likes to play with his prey. He is the best hunter on the island, no, on the planet, no, in the whole universe. You hot away because he let you, not because you're so good. You get the point.
-+ [**Toad**](toad-boss)
-+ [**Tarantula**](tarantula-boss)
++ [**Toad**](toad-boss) is big and ancient. He is also very slow, but likes a good moth snack.
++ [**Tarantula**](tarantula-boss) lives in the cave entrance. Webs and webs, and tunnels deep, make no sound, he lies asleep, watch for every step you take, little hawkmoth, he's awake.
 + [**Mole**](mole-boss)
 
 ## Neutral creatures
