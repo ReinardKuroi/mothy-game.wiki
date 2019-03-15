@@ -1,3 +1,5 @@
+[**HOME**](Home) >> **CREATURES**
+
 This is a list of creatures that populate the universe of Mothy Game (I have to come up with a bloody name, don't I?). It is constantly updated and should include cross-references to code and other technical things, as well as the world section of the wiki.
 
 ## Playable creatures and NPCs
