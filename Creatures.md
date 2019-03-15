@@ -31,17 +31,17 @@ This is a list of creatures that populate the universe of **Mothy Game** (_I hav
 + [**Anglerfish**](anglerfish-boss) lives in the deepest cave lake that is connected to the ocean. The waters near him are deserted. He doesn't talk to food, so don't bother.
 + [**Hornet**](hornet-boss) likes to play with his prey. He is the best hunter on the island, no, on the planet, no, in the whole universe. You hot away because he let you, not because you're so good. You get the point.
 + [**Toad**](toad-boss) is big and ancient. He is also very slow, but likes a good moth snack.
-+ [**Tarantula**](tarantula-boss) lives in the cave entrance. Webs and webs, and tunnels deep, make no sound, he lies asleep, watch for every step you take, little hawkmoth, he's awake.
-+ [**Mole**](mole-boss)
++ [**Tarantula**](tarantula-boss) lives in the cave entrance. _Webs and webs, and tunnels deep, make no sound, he lies asleep, watch for every step you take, little hawkmoth, **I'm awake**._
++ [**Mole**](mole-boss) consistently appears here and there in the early part of the game. You have to path around him and his hills.
 
 ## Neutral creatures
 
-+ [**Bees**](bees)
++ [**Bees**](bees) don't give a damn, just like ants. They have a separate society and don't really interact with anyone.
 + [**Glowworms**](glowworms)
-+ [**Ants**](ants) are the main population of the island. They are an agrarian race, they don't have metalworking, but they are masters at making tools out of everything else. They use beetles and aphids as their livestock.
++ [**Ants**](ants) are the main population of the island. They are an agrarian race, they don't have metalworking, but they are masters at making tools out of everything else. They use beetles and aphids as their livestock. Most ants are workers and don't talk.
 + [**Ladybugs**](ladybugs) are a bane of ants' population. They prey on aphids, but are not very intelligent. Not interested in **Mantha**, but can be aggressive if provoked.
-+ [**Grasshoppers**](grasshgoppers)
-+ [**Aphids**](aphids)
-+ [**Fruit Flies**](fruit-flies)
-+ [**Stag Beetels**](stag-beetles)
++ [**Grasshoppers**](grasshgoppers) hop on grass. They are intelligent and sometimes act as couriers.
++ [**Aphids**](aphids) DRINCC PLANT JUCE and produce BEPIS for ants to feed on.
++ [**Fruit Flies**](fruit-flies) fly and fruit. Not really, they eat fruit matter and generally buzz around in large groups.
++ [**Stag Beetels**](stag-beetles) are used by ants for heavy lifting and transport. They are about as intelligent as orges.
 + add more
